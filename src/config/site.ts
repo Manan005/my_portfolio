@@ -78,7 +78,7 @@ export const site = {
     twitter: "https://x.com/mananB_S",
     linkedin: "https://www.linkedin.com/in/manan-surati",
     email: "mailto:manansurti123@gmail.com",
-    resume: "https://drive.google.com/file/d/1-pnjaofABOqfq3ktJ6nMUi8N4IOrdCqT/view?usp=drive_link",
+    resume: "https://drive.google.com/file/d/1fn6NmVvbc9n8VwJ1K29YGH-ZlvJQgiE5/view?usp=sharing",
     discord: "",
     medium: "",
   },
@@ -86,7 +86,7 @@ export const site = {
     {
       company: "SWYN Digital",
       role: "Full Stack Developer Intern",
-      period: "Aug 2026 – Oct 2026",
+      period: "Aug 2026 – Nov 2026",
       blurb:
         "Built a multi-tenant rental management platform (NestJS, MySQL, Next.js) with tenant isolation, role-based permissions and token auth, and an animated 3D company landing page with Next.js, Three.js and GSAP. Integrated the WhatsApp Cloud API for booking and payment notifications, and redesigned the staff interface with a new design system, dark mode and visual regression testing.",
       url: "",
@@ -191,9 +191,9 @@ export const site = {
     {
       title: "Smart Wardrobe Manager",
       blurb:
-        "A cross-platform mobile app for efficient wardrobe tracking and \"Cost Per Wear\" visualization, with weather-aware daily outfit suggestions.",
+        "A cross-platform mobile app for wardrobe tracking, with outfit scheduling, a \"Smart Shuffle\" outfit randomizer and live local weather.",
       story:
-        "Engineered a responsive \"Bento Grid\" dashboard using React Native Reanimated for smooth, 60fps interactions. A context-aware \"Smart Shuffle\" feature uses live weather data to automate daily outfit suggestions, backed by Supabase and Supabase Auth.",
+        "Built a responsive \"Bento Grid\" dashboard with React Native Reanimated animations. Smart Shuffle randomizes tops, bottoms and shoes while keeping locked items. Outfits can be scheduled to dates, weather comes from the Open-Meteo API, and data is stored in Supabase with Supabase Auth and row-level security.",
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "Reanimated", "Weather API"],
       year: "2026",
       links: {
