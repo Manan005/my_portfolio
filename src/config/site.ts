@@ -142,6 +142,27 @@ export const site = {
       categories: ["AI / ML"],
     },
     {
+      title: "VERITAS: Fake News Detection",
+      blurb:
+        "A fact-checking web app for English, Hindi and Gujarati news. Give it a headline, link or screenshot and it returns a fake-news score, a credibility rating and the reasons.",
+      story:
+        "A FastAPI backend reads screenshots with Tesseract OCR and scrapes article links, then matches the text against recent articles from 35 news feeds using multilingual sentence embeddings. Gemini gives the verdict with those matching articles as evidence. When a story can't be confirmed, the app says so instead of guessing.\n\nIf Gemini is unavailable, a fine-tuned MuRIL model takes over for Hindi and Gujarati. On 2026 news it had never seen, it correctly passed 56 of 60 real Hindi items and 48 of 60 Gujarati ones. A second model, XLM-RoBERTa for English, didn't carry over to current news, so it is labelled experimental and never decides a verdict. Both models are published on Hugging Face.",
+      stack: ["Python", "FastAPI", "PyTorch", "Hugging Face", "Gemini API", "Tesseract OCR", "React 19", "TypeScript"],
+      year: "2026",
+      links: {
+        source: "https://github.com/Manan005/FNDS_DE",
+      },
+      featured: true,
+      image: "/project-images/veritas.jpg",
+      screenshots: [
+        "/project-images/veritas-home.jpg",
+        "/project-images/veritas-fake.jpg",
+        "/project-images/veritas-real.jpg",
+        "/project-images/veritas-gujarati.jpg",
+      ],
+      categories: ["AI / ML", "Fullstack"],
+    },
+    {
       title: "Zero-Cloud",
       blurb:
         "A privacy-first, 100% offline codebase onboarding and semantic search engine: index any local repository and ask natural-language questions about it without a single line of code leaving your machine.",
