@@ -1,4 +1,5 @@
 import React, { createContext, useContext, useEffect, useState } from "react";
+import { playClick } from "@/lib/click-sound";
 
 type Theme = "dark" | "light";
 
@@ -33,6 +34,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
   }, [theme]);
 
   const toggleTheme = () => {
+    playClick();
     setThemeState((prev) => (prev === "dark" ? "light" : "dark"));
   };
 

@@ -4,7 +4,8 @@ export type Project = {
   story?: string;
   stack: string[];
   year: string;
-  links: { live?: string; source?: string };
+  /** `liveLabel` replaces the default "Live Demo" button text */
+  links: { live?: string; liveLabel?: string; source?: string };
   featured?: boolean;
   status?: string;
   image?: string;
@@ -78,7 +79,7 @@ export const site = {
     twitter: "https://x.com/mananB_S",
     linkedin: "https://www.linkedin.com/in/manan-surati",
     email: "mailto:manansurti123@gmail.com",
-    resume: "https://drive.google.com/file/d/1fn6NmVvbc9n8VwJ1K29YGH-ZlvJQgiE5/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/1mbQTlvHRmaJXxb8Mm_gEETp_JgVrOz-P/view?usp=sharing",
     discord: "",
     medium: "",
   },
@@ -218,6 +219,8 @@ export const site = {
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "Reanimated", "Weather API"],
       year: "2026",
       links: {
+        live: "https://drive.google.com/file/d/1F04bh4r-sIcCBg9qrceWJzXv1Vr7GpxK/view",
+        liveLabel: "Download APK",
         source: "https://github.com/Manan005/closet_app_native",
       },
       featured: true,
