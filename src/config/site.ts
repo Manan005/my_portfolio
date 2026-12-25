@@ -78,7 +78,7 @@ export const site = {
     twitter: "https://x.com/mananB_S",
     linkedin: "https://www.linkedin.com/in/manan-surati",
     email: "mailto:manansurti123@gmail.com",
-    resume: "https://drive.google.com/file/d/1fn6NmVvbc9n8VwJ1K29YGH-ZlvJQgiE5/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/1mbQTlvHRmaJXxb8Mm_gEETp_JgVrOz-P/view?usp=sharing",
     discord: "",
     medium: "",
   },
