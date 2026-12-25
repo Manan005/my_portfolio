@@ -125,23 +125,6 @@ export const site = {
       categories: ["Fullstack", "Backend"],
     },
     {
-      title: "Heart Disease Risk Prediction",
-      blurb:
-        "An end-to-end machine learning system that estimates a patient's risk of heart disease from routine clinical data, from exploratory analysis to a deployed web app that explains every prediction.",
-      story:
-        "Trained on the UCI Heart Disease dataset (920 patients from 4 hospitals). Logistic Regression, Random Forest and XGBoost were compared using grid search and 5-fold stratified cross-validation inside scikit-learn Pipelines. Logistic Regression won and reached 0.89 ROC-AUC on a held-out test set. The decision threshold was tuned on out-of-fold training predictions for at least 90% recall, which cut missed diagnoses from 17 to 11 (89% test recall).\n\nThe analysis uncovered two data-leakage traps. Every Swiss record stored cholesterol as 0, which made cholesterol look protective (correlation −0.23, flipping to +0.12 once fixed). Missing-value patterns also encoded the hospital itself: answering \"unknown\" for blood sugar raised the predicted risk from 50% to 84%. Both were fixed in the preprocessing pipeline, trading about 1 point of AUC for a model that is actually valid.\n\nThe Streamlit app returns a risk probability, a Low / Moderate / High level, and the factors pushing each prediction up or down.",
-      stack: ["Python", "Scikit-learn", "XGBoost", "Pandas", "NumPy", "Matplotlib", "Streamlit"],
-      year: "2026",
-      links: {
-        live: "https://heart-disease-risk-manan.streamlit.app/",
-        source: "https://github.com/Manan005/heart-disease-prediction",
-      },
-      featured: true,
-      image: "/project-images/heart-disease.jpg",
-      screenshots: ["/project-images/heart-disease-full.jpg", "/project-images/heart-disease-eval.jpg"],
-      categories: ["AI / ML"],
-    },
-    {
       title: "VERITAS: Fake News Detection",
       blurb:
         "A fact-checking web app for English, Hindi and Gujarati news. Give it a headline, link or screenshot and it returns a fake-news score, a credibility rating and the reasons.",
@@ -160,7 +143,41 @@ export const site = {
         "/project-images/veritas-real.jpg",
         "/project-images/veritas-gujarati.jpg",
       ],
+      status: "Team project",
       categories: ["AI / ML", "Fullstack"],
+    },
+    {
+      title: "Heart Disease Risk Prediction",
+      blurb:
+        "An end-to-end machine learning system that estimates a patient's risk of heart disease from routine clinical data, from exploratory analysis to a deployed web app that explains every prediction.",
+      story:
+        "Trained on the UCI Heart Disease dataset (920 patients from 4 hospitals). Logistic Regression, Random Forest and XGBoost were compared using grid search and 5-fold stratified cross-validation inside scikit-learn Pipelines. Logistic Regression won and reached 0.89 ROC-AUC on a held-out test set. The decision threshold was tuned on out-of-fold training predictions for at least 90% recall, which cut missed diagnoses from 17 to 11 (89% test recall).\n\nThe analysis uncovered two data-leakage traps. Every Swiss record stored cholesterol as 0, which made cholesterol look protective (correlation −0.23, flipping to +0.12 once fixed). Missing-value patterns also encoded the hospital itself: answering \"unknown\" for blood sugar raised the predicted risk from 50% to 84%. Both were fixed in the preprocessing pipeline, trading about 1 point of AUC for a model that is actually valid.\n\nThe Streamlit app returns a risk probability, a Low / Moderate / High level, and the factors pushing each prediction up or down.",
+      stack: ["Python", "Scikit-learn", "XGBoost", "Pandas", "NumPy", "Matplotlib", "Streamlit"],
+      year: "2026",
+      links: {
+        live: "https://heart-disease-risk-manan.streamlit.app/",
+        source: "https://github.com/Manan005/heart-disease-prediction",
+      },
+      featured: true,
+      image: "/project-images/heart-disease.jpg",
+      screenshots: ["/project-images/heart-disease-full.jpg", "/project-images/heart-disease-eval.jpg"],
+      categories: ["AI / ML"],
+    },
+    {
+      title: "Digital Wellbeing for Web Browser",
+      blurb:
+        "A browser extension that tracks screen time and has a built-in AI chat. Ask \"when do I browse the most?\" and it answers from your own data, with the AI running entirely on your device.",
+      story:
+        "The chat understands questions in three steps: a fast keyword parser, then Chrome's built-in Gemini Nano where it's available, then a small sentence-embedding model (MiniLM) running in a Web Worker. The embedding model matches each question against 318 example phrasings using k-nearest neighbours.\n\nThe AI only works out what is being asked. Every number is calculated in code from locally stored data, so the model can't make up a figure. The chat never sends your questions or usage data to a server, and it works offline after a one-time model download.\n\nThe extension also has a 7-day dashboard, daily site limits with blocking, and light and dark themes. It runs on Chromium browsers and Firefox, and is covered by 140 automated tests.",
+      stack: ["React", "TypeScript", "Transformers.js", "Gemini Nano", "ONNX Runtime Web", "Tailwind CSS", "Vite", "Manifest V3"],
+      year: "2026",
+      links: {
+        source: "https://github.com/Manan005/Digital-Wellbeing-Desktop---Web-Extension",
+      },
+      featured: true,
+      image: "/project-images/digital-wellbeing-chat.jpg",
+      screenshots: ["/project-images/digital-wellbeing-chat-full.jpg", "/project-images/digital-wellbeing-full.jpg"],
+      categories: ["AI / ML", "Frontend"],
     },
     {
       title: "Zero-Cloud",
@@ -192,22 +209,6 @@ export const site = {
       featured: true,
       status: "Hackathon Winner",
       categories: ["Backend"],
-    },
-    {
-      title: "Digital Wellbeing for Web Browser",
-      blurb:
-        "A custom browser extension built with React and TypeScript for seamless screen time tracking and digital habit management.",
-      story:
-        "Engineered a responsive Tailwind CSS dashboard and robust background workers to capture and visualize real-time website engagement, built on the Web Extension API and bundled with Vite.",
-      stack: ["React", "TypeScript", "Tailwind CSS", "Vite", "Web Extension API"],
-      year: "2026",
-      links: {
-        source: "https://github.com/Manan005/Digital-Wellbeing-Desktop---Web-Extension",
-      },
-      featured: true,
-      image: "/project-images/digital-wellbeing.jpg",
-      screenshots: ["/project-images/digital-wellbeing-full.jpg"],
-      categories: ["Frontend"],
     },
     {
       title: "Smart Wardrobe Manager",
