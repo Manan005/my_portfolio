@@ -4,7 +4,8 @@ export type Project = {
   story?: string;
   stack: string[];
   year: string;
-  links: { live?: string; source?: string };
+  /** `liveLabel` replaces the default "Live Demo" button text */
+  links: { live?: string; liveLabel?: string; source?: string };
   featured?: boolean;
   status?: string;
   image?: string;
@@ -218,6 +219,8 @@ export const site = {
       stack: ["React Native", "Expo", "TypeScript", "Supabase", "Reanimated", "Weather API"],
       year: "2026",
       links: {
+        live: "https://drive.google.com/file/d/1F04bh4r-sIcCBg9qrceWJzXv1Vr7GpxK/view",
+        liveLabel: "Download APK",
         source: "https://github.com/Manan005/closet_app_native",
       },
       featured: true,

@@ -255,11 +255,11 @@ export function ProjectCard({ project: p, index = 0 }: { project: Project; index
               href={p.links.live}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`${p.title} live site`}
+              aria-label={`${p.title}: ${p.links.liveLabel ?? "Live Demo"}`}
               className="inline-flex items-center gap-1 rounded-md border border-[var(--line)] bg-[var(--chip)] px-2 py-1 font-mono text-[10.5px] text-[var(--muted)] transition-all duration-200 hover:-translate-y-0.5 hover:border-[var(--fg)] hover:bg-[var(--fg)] hover:text-[var(--bg)]"
             >
               <Globe className="size-3.5" />
-              Live Demo
+              {p.links.liveLabel ?? "Live Demo"}
             </a>
           )}
           {p.links.source && (
