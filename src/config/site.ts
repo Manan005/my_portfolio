@@ -143,7 +143,6 @@ export const site = {
         "/project-images/veritas-real.jpg",
         "/project-images/veritas-gujarati.jpg",
       ],
-      status: "Team project",
       categories: ["AI / ML", "Fullstack"],
     },
     {
